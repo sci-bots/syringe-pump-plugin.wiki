@@ -2,9 +2,15 @@
 
 The [MicroDrop][1] syringe pump plugin is designed to work with the hardware described [here](https://github.com/sci-bots/stepper-motor-controller#hardware).
 
+## Installation ##
+
+To download the plugin within MicroDrop, launch the plugin manager by selecting the menu item `File/Manage Plugins...`. Then press the `Download plugin...` button. Select `syringe_pump_plugin` from the list and click the `OK` button. After restarting MicroDrop, the plugin should automatically download and install (including any necessary dependencies).
+
+![wikilink](https://github.com/sci-bots/syringe-pump-plugin/wiki/images/Download plugins.png)
+
 ## Hardware configuration ##
 
-The following hardware configuration options are available via the MicroDrop menu option *`Tools/Syringe pump plugin/Edit configuration settings...`*:
+The following hardware configuration options are available via the MicroDrop menu option `Tools/Syringe pump plugin/Edit configuration settings...`:
 
 | Setting              | Description |
 | -------------------- | ----------- |
@@ -18,7 +24,7 @@ Note that these setting are stored in the Arduino's EEPROM memory and are persis
 
 ## Application options ##
 
-The following application-level options are available via the MicroDrop menu option *`File/Options`*:
+The following application-level options are available via the MicroDrop menu option `File/Options`:
 
 | Setting              | Description |
 | -------------------- | ----------- |
